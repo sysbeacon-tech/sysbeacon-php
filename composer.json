@@ -1,0 +1,41 @@
+{
+  "name": "sysbeacon/sysbeacon-php",
+  "description": "PHP client for the SysBeacon uptime monitoring API",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "uptime",
+    "monitoring",
+    "status-page",
+    "api",
+    "client",
+    "heartbeat"
+  ],
+  "homepage": "https://sysbeacon.com",
+  "authors": [
+    {
+      "name": "SysBeacon",
+      "homepage": "https://sysbeacon.com"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/sysbeacon-tech/sysbeacon-php/issues",
+    "source": "https://github.com/sysbeacon-tech/sysbeacon-php"
+  },
+  "require": {
+    "php": ">=8.0",
+    "ext-json": "*"
+  },
+  "suggest": {
+    "ext-curl": "Used when available; the client falls back to PHP streams otherwise"
+  },
+  "autoload": {
+    "psr-4": {
+      "SysBeacon\\Sdk\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  },
+  "minimum-stability": "stable"
+}
