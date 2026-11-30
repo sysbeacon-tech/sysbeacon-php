@@ -1,6 +1,8 @@
 # SysBeacon PHP client
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Latest version](https://img.shields.io/packagist/v/sysbeacon/sysbeacon-php.svg)](https://packagist.org/packages/sysbeacon/sysbeacon-php)
+[![Downloads](https://img.shields.io/packagist/dm/sysbeacon/sysbeacon-php.svg)](https://packagist.org/packages/sysbeacon/sysbeacon-php)
 [![CI](https://github.com/sysbeacon-tech/sysbeacon-php/actions/workflows/ci.yml/badge.svg)](https://github.com/sysbeacon-tech/sysbeacon-php/actions/workflows/ci.yml)
 [![PHP](https://img.shields.io/badge/php-%3E%3D8.0-777bb4.svg)](composer.json)
 
@@ -35,12 +37,7 @@ The SysBeacon API is a plain JSON API, so a `curl` call is enough for one script
 composer require sysbeacon/sysbeacon-php
 ```
 
-Until the package is on Packagist, add the repository directly:
-
-```bash
-composer config repositories.sysbeacon vcs https://github.com/sysbeacon-tech/sysbeacon-php
-composer require sysbeacon/sysbeacon-php:dev-main
-```
+Package page: [packagist.org/packages/sysbeacon/sysbeacon-php](https://packagist.org/packages/sysbeacon/sysbeacon-php).
 
 ## Getting an API key
 
